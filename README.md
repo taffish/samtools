@@ -8,6 +8,18 @@ SAMtools converts, sorts, indexes and summarizes sequencing alignments in SAM, B
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**SAMtools 1.25** includes **HTSlib 1.25**. Give `samtools` followed by a subcommand such as `view`, or put a standalone program directly after the launcher.
+
+- **Files and indexes** — `bgzip`, `tabix`, `htsfile` and `annot-tsv`.
+- **Reference cache** — `seq_cache_populate.py` and `seq_cache_populate.pl` use local references. The bundled `ref-cache` HTTP service has not been validated here.
+- **Plots and checksums** — `plot-bamstats`, `plot-ampliconstats`, `md5fa` and `md5sum-lite`.
+- **Format helpers** — `ace2sam`, `maq2sam-long`, `maq2sam-short`, `blast2sam.pl`, `bowtie2sam.pl`, `export2sam.pl`, `novo2sam.pl`, `psl2sam.pl`, `soap2sam.pl`, `zoom2sam.pl` and `sam2vcf.pl`.
+- **Other utilities** — `fasta-sanitize.pl`, `interpolate_sam.pl`, `samtools.pl`, `wgsim` and `wgsim_eval.pl`.
+
+BCFtools and the Crypt4GH plugin are separate installations.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
