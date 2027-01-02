@@ -2,9 +2,14 @@
 
 SAMtools converts, sorts, indexes and summarizes sequencing alignments in SAM, BAM and CRAM files.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+SAMtools is developed by the [SAMtools project](https://www.htslib.org/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `samtools` · `1.25-r1` · [Upstream](https://www.htslib.org/) · [TAFFISH Hub](https://taffish.github.io/en/apps/samtools/1.25-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `samtools` · `1.25-r1`
+
+📖 **Usage guide** — Explore commands and parameters on [TAFFISH Hub](https://taffish.github.io/en/apps/samtools/1.25-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/samtools) and [GHCR](https://github.com/taffish/samtools/pkgs/container/samtools).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
